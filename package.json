@@ -1,0 +1,15 @@
+{
+  "name": "claude-pro-router",
+  "version": "1.0.0",
+  "description": "OpenAI-compatible API bridge for Claude CLI with automatic model routing. Use your Claude Pro/Max subscription instead of API tokens.",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": { "claude-pro-router": "src/server.js" },
+  "scripts": { "start": "node src/server.js", "dev": "node --watch src/server.js" },
+  "keywords": ["claude","anthropic","openai-compatible","api-bridge","model-router","claude-pro","openclaw","cursor"],
+  "author": "Catalin Jibleanu",
+  "license": "MIT",
+  "dependencies": { "express": "^4.21.0" },
+  "engines": { "node": ">=18.0.0" },
+  "repository": { "type": "git", "url": "https://github.com/CataDef/claude-pro-router" }
+}
